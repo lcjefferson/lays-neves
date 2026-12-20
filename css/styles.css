@@ -333,7 +333,11 @@ h1 em, h2 em { color: var(--gold); }
   object-fit: cover;
 }
 
+.hero__frame .cmp { height: 100%; }
+.hero__frame .cmp[data-orient="h"] .cmp__tag { top: 0.8rem; bottom: auto; }
+
 .hero__photo figcaption {
+  pointer-events: none;
   position: absolute;
   left: 0;
   right: 0;
