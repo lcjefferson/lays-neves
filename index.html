@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lays Neves · Estética dental em Fortaleza</title>
   <meta name="description" content="Estética dental com assinatura e naturalidade. Facetas e lentes em resina e porcelana com a Dra. Lays Neves, no BS Design, em Fortaleza.">
-  <meta name="theme-color" content="#12110f">
+  <meta name="theme-color" content="#0e0d0b">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <meta property="og:title" content="Lays Neves · Estética dental">
   <meta property="og:description" content="Facetas e lentes em resina e porcelana, com assinatura e naturalidade. BS Design, Fortaleza.">
@@ -47,6 +47,7 @@
       <a href="#dra">A dra.</a>
       <a href="#tratamentos">Tratamentos</a>
       <a href="#casos">Casos</a>
+      <a href="#videos">Vídeos</a>
       <a href="#visita">Visita</a>
       <a href="https://www.instagram.com/laysneves/" target="_blank" rel="noopener">Instagram</a>
     </nav>
@@ -75,7 +76,7 @@
           <p class="hero__meta">BS Design · Aldeota, Fortaleza<span>CRO/CE 10051</span></p>
         </div>
         <figure class="hero__photo">
-          <img src="img/resina-rosto.jpg" alt="Retrato de paciente após facetas em resina, caso clínico da Dra. Lays Neves" width="819" height="1024" fetchpriority="high">
+          <div class="hero__frame"><img src="img/resina-rosto.jpg" alt="Retrato de paciente após facetas em resina, caso clínico da Dra. Lays Neves" width="819" height="1024" fetchpriority="high"></div>
           <figcaption>Caso clínico · Facetas em resina</figcaption>
         </figure>
       </div>
@@ -83,8 +84,8 @@
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <p>Reanatomização · Facetas em resina · Lentes de porcelana · Gengivoplastia · Bruxismo e DTM · Casos clínicos ·&nbsp;</p>
-        <p>Reanatomização · Facetas em resina · Lentes de porcelana · Gengivoplastia · Bruxismo e DTM · Casos clínicos ·&nbsp;</p>
+        <p>Reanatomização<i></i>Facetas em resina<i></i>Lentes de porcelana<i></i>Gengivoplastia<i></i>Bruxismo e DTM<i></i>Casos clínicos<i></i></p>
+        <p>Reanatomização<i></i>Facetas em resina<i></i>Lentes de porcelana<i></i>Gengivoplastia<i></i>Bruxismo e DTM<i></i>Casos clínicos<i></i></p>
       </div>
     </div>
 
@@ -92,7 +93,7 @@
       <div class="shell about__layout">
         <div class="about__intro">
           <p class="kicker">A dra.</p>
-          <h2>A medida certa entre forma, cor e o seu rosto.</h2>
+          <h2>A medida certa entre forma, cor e <em>o seu rosto.</em></h2>
           <div class="about__copy">
             <p>Cada sorriso pede a sua medida. A Dra. Lays Neves, cirurgiã-dentista, desenha o tratamento a partir do rosto: a linha do sorriso, a gengiva, o tom que a pele aceita e o que a mordida sustenta.</p>
             <p>Resina e porcelana entram como matéria desse desenho. O resultado procura naturalidade — textura, translucidez e proporção — com a precisão de um trabalho de assinatura.</p>
@@ -129,11 +130,11 @@
       <div class="shell">
         <div class="treat__head">
           <p class="kicker">Tratamentos</p>
-          <h2>Resina e porcelana, com a mesma assinatura.</h2>
+          <h2>Resina e porcelana, <em>com a mesma assinatura.</em></h2>
         </div>
         <div class="treat__layout">
           <figure class="treat__visual">
-            <img src="img/porcelana-detalhe.jpg" alt="Close de lentes de porcelana após o tratamento" width="1024" height="1024">
+            <img src="img/porcelana-detalhe.jpg" alt="Close de lentes de porcelana após o tratamento" width="1024" height="1024" loading="lazy">
             <figcaption>Porcelana · depois</figcaption>
           </figure>
           <ol class="treat__list">
@@ -181,67 +182,173 @@
       <div class="shell">
         <div class="cases__head">
           <p class="kicker kicker--light">Casos clínicos</p>
-          <h2>Arraste a linha. O rosto continua o mesmo.</h2>
+          <h2>Arraste a linha.<br><em>O rosto continua o mesmo.</em></h2>
           <p id="cmp-hint">Antes de um lado, depois do outro. Cada planejamento é individual — estas fotos mostram casos reais da dra., e o seu terá a sua medida.</p>
         </div>
         <div class="portraits">
           <figure class="shot">
-            <div class="cmp" data-orient="h" style="--pos:30%; aspect-ratio:819/2048" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="30" aria-label="Comparar antes e depois, facetas em resina" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/resina-presenca.jpg" alt="" width="819" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/resina-presenca.jpg" alt="" width="819" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="h" style="--pos:30%; aspect-ratio:3/5" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="8" aria-valuemax="92" aria-valuenow="30" aria-label="Comparar antes e depois, facetas em resina" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/resina-presenca.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/resina-presenca.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Facetas em resina</strong><span>Presença do sorriso</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="cmp" data-orient="h" style="--pos:32%; aspect-ratio:1/2" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="32" aria-label="Comparar antes e depois, lentes de porcelana" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/porcelana-rosto.jpg" alt="" width="1024" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/porcelana-rosto.jpg" alt="" width="1024" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="h" style="--pos:32%; aspect-ratio:3/5" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="8" aria-valuemax="92" aria-valuenow="32" aria-label="Comparar antes e depois, lentes de porcelana" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/porcelana-rosto.jpg" alt="" width="1024" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/porcelana-rosto.jpg" alt="" width="1024" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Lentes de porcelana</strong><span>Sorriso refeito em cerâmica</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="cmp" data-orient="h" style="--pos:28%; aspect-ratio:819/2048" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="28" aria-label="Comparar antes e depois, facetas em resina no rosto" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/resina-rosto.jpg" alt="" width="819" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/resina-rosto.jpg" alt="" width="819" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="h" style="--pos:28%; aspect-ratio:3/5" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="8" aria-valuemax="92" aria-valuenow="28" aria-label="Comparar antes e depois, facetas em resina no rosto" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/resina-rosto.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/resina-rosto.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Facetas em resina</strong><span>Leitura do rosto</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="cmp" data-orient="h" style="--pos:50%; aspect-ratio:3/5" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar antes e depois, sorriso no rosto, segundo caso" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/caso-rosto-02.jpg" alt="" width="1023" height="1280" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/caso-rosto-02.jpg" alt="" width="1023" height="1280" draggable="false" loading="lazy"></div>
+              <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
+            </div>
+            <figcaption><strong>Harmonia do sorriso</strong><span>Leitura do rosto</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="cmp" data-orient="h" style="--pos:50%; aspect-ratio:3/5" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar antes e depois, sorriso no rosto, terceiro caso" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/caso-rosto-03.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/caso-rosto-03.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
+            </div>
+            <figcaption><strong>Harmonia do sorriso</strong><span>Naturalidade</span></figcaption>
           </figure>
         </div>
         <div class="details">
           <figure class="shot">
-            <div class="cmp" data-orient="v" style="--pos:34%; aspect-ratio:2/1" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="34" aria-label="Comparar antes e depois, detalhe em porcelana" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/porcelana-detalhe.jpg" alt="" width="1024" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/porcelana-detalhe.jpg" alt="" width="1024" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="v" style="--pos:34%; aspect-ratio:8/5" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="34" aria-label="Comparar antes e depois, detalhe em porcelana" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/porcelana-detalhe.jpg" alt="" width="1024" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/porcelana-detalhe.jpg" alt="" width="1024" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Porcelana em detalhe</strong><span>Borda, textura e cor</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="cmp" data-orient="v" style="--pos:36%; aspect-ratio:818/512" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="36" aria-label="Comparar antes e depois, facetas em resina em detalhe" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/resina-04.jpg" alt="" width="818" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/resina-04.jpg" alt="" width="818" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="v" style="--pos:36%; aspect-ratio:818/512" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="36" aria-label="Comparar antes e depois, facetas em resina em detalhe" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/resina-04.jpg" alt="" width="818" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/resina-04.jpg" alt="" width="818" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Facetas em resina</strong><span>Harmonia anterior</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="cmp" data-orient="v" style="--pos:30%; aspect-ratio:818/512" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="30" aria-label="Comparar antes e depois, cor e desenho em resina" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/resina-batom.jpg" alt="" width="818" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/resina-batom.jpg" alt="" width="818" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="v" style="--pos:30%; aspect-ratio:818/512" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="30" aria-label="Comparar antes e depois, cor e desenho em resina" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/resina-batom.jpg" alt="" width="818" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/resina-batom.jpg" alt="" width="818" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Facetas em resina</strong><span>Cor e desenho</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="cmp" data-orient="v" style="--pos:32%; aspect-ratio:819/512" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="32" aria-label="Comparar antes e depois, detalhe anterior em resina" aria-describedby="cmp-hint">
-              <div class="cmp__pane cmp__pane--after"><img src="img/resina-05.jpg" alt="" width="819" height="1024" draggable="false"></div>
-              <div class="cmp__pane cmp__pane--before"><img src="img/resina-05.jpg" alt="" width="819" height="1024" draggable="false"></div>
+            <div class="cmp" data-orient="v" style="--pos:32%; aspect-ratio:819/512" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="32" aria-label="Comparar antes e depois, detalhe anterior em resina" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/resina-05.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/resina-05.jpg" alt="" width="819" height="1024" draggable="false" loading="lazy"></div>
               <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
             </div>
             <figcaption><strong>Facetas em resina</strong><span>Detalhe anterior</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="cmp" data-orient="v" style="--pos:50%; aspect-ratio:8/5" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar antes e depois, cor e forma em detalhe" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/caso-sorriso-01.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/caso-sorriso-01.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
+            </div>
+            <figcaption><strong>Cor e forma</strong><span>Sorriso em detalhe</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="cmp" data-orient="v" style="--pos:50%; aspect-ratio:8/5" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar antes e depois, proporção em detalhe, segundo caso" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/caso-sorriso-02.jpg" alt="" width="1023" height="1280" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/caso-sorriso-02.jpg" alt="" width="1023" height="1280" draggable="false" loading="lazy"></div>
+              <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
+            </div>
+            <figcaption><strong>Proporção</strong><span>Sorriso em detalhe</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="cmp" data-orient="v" style="--pos:50%; aspect-ratio:8/5" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar antes e depois, alinhamento visual em detalhe, terceiro caso" aria-describedby="cmp-hint">
+              <div class="cmp__pane cmp__pane--after"><img src="img/caso-sorriso-03.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <div class="cmp__pane cmp__pane--before"><img src="img/caso-sorriso-03.jpg" alt="" width="1280" height="1600" draggable="false" loading="lazy"></div>
+              <span class="cmp__line" aria-hidden="true"></span>
+              <span class="cmp__grip" aria-hidden="true"></span>
+              <span class="cmp__tag cmp__tag--before" aria-hidden="true">Antes</span>
+              <span class="cmp__tag cmp__tag--after" aria-hidden="true">Depois</span>
+            </div>
+            <figcaption><strong>Desenho do sorriso</strong><span>Sorriso em detalhe</span></figcaption>
+          </figure>
+        </div>
+        <figure class="shot feature">
+          <img src="img/caso-resultado.jpg" alt="Paciente sorrindo após o tratamento, ao lado de um close do sorriso, caso clínico da Dra. Lays Neves" width="1025" height="1280" loading="lazy">
+          <figcaption><strong>O resultado de perto</strong><span>Rosto e detalhe</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="videos" id="videos">
+      <div class="shell">
+        <div class="videos__head">
+          <p class="kicker">Vídeos</p>
+          <h2>O sorriso <em>em movimento.</em></h2>
+          <p>Fala, luz e expressão: o que a foto não mostra por inteiro.</p>
+        </div>
+        <div class="videos__grid">
+          <figure class="video">
+            <video controls playsinline preload="none" poster="img/video-01.jpg" width="576" height="1024" aria-label="Vídeo: a dra. Lays Neves e o resultado de um paciente">
+              <source src="video/video-01.mp4" type="video/mp4">
+              <a href="video/video-01.mp4">Baixar o vídeo</a>
+            </video>
+            <figcaption>O olhar da dra. sobre o caso</figcaption>
+          </figure>
+          <figure class="video">
+            <video controls playsinline preload="none" poster="img/video-02.jpg" width="576" height="1024" aria-label="Vídeo: o sorriso de uma paciente em movimento">
+              <source src="video/video-02.mp4" type="video/mp4">
+              <a href="video/video-02.mp4">Baixar o vídeo</a>
+            </video>
+            <figcaption>Um sorriso em movimento</figcaption>
           </figure>
         </div>
       </div>
@@ -251,7 +358,7 @@
       <div class="shell">
         <div class="method__head">
           <p class="kicker">O caminho</p>
-          <h2>Quatro tempos, um sorriso só seu.</h2>
+          <h2>Quatro tempos, <em>um sorriso só seu.</em></h2>
         </div>
         <ol class="method__list">
           <li>
@@ -282,7 +389,7 @@
       <div class="shell visit__grid">
         <div class="visit__lead">
           <p class="kicker kicker--light">Visita</p>
-          <h2>Dois endereços. O mesmo critério.</h2>
+          <h2>Dois endereços. <em>O mesmo critério.</em></h2>
           <p>Atendimento com hora marcada. A avaliação é o começo do plano: a gente olha, escuta e decide junto o que faz sentido.</p>
         </div>
         <article class="card">
@@ -308,7 +415,7 @@
     <section class="close">
       <div class="shell">
         <p class="kicker">Seu sorriso</p>
-        <h2>Pode ser o seu — no ponto.</h2>
+        <h2>Pode ser o seu —<br><em>no ponto.</em></h2>
         <a class="btn btn--dark" href="https://wa.me/5585996978313?text=Ol%C3%A1!%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Lays%20Neves." target="_blank" rel="noopener">Agendar avaliação</a>
       </div>
     </section>
@@ -322,6 +429,7 @@
         <p><a href="https://www.instagram.com/laysneves/" target="_blank" rel="noopener">@laysneves</a></p>
       </div>
       <p class="footer__note">Imagens de casos clínicos reais. O resultado varia de pessoa para pessoa e depende de avaliação individual. Este site apresenta o trabalho da profissional e não promete um desfecho idêntico.</p>
+      <p class="footer__credit">Desenvolvido por <a href="https://www.instagram.com/jeffersonleonell" target="_blank" rel="noopener">Leonel</a></p>
     </div>
   </footer>
 
