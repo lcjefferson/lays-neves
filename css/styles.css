@@ -311,20 +311,18 @@ h1 em, h2 em { color: var(--gold); }
   margin: 0 1rem 1rem 0;
 }
 
-/* filete em arco deslocado atrás do retrato */
+/* filete deslocado atrás do retrato */
 .hero__photo::before {
   content: "";
   position: absolute;
   inset: 1rem -1rem -1rem 1rem;
   border: 1px solid rgba(183, 156, 120, 0.5);
-  border-radius: 999px 999px 0 0;
 }
 
 .hero__frame {
   position: relative;
   height: 100%;
   overflow: hidden;
-  border-radius: 999px 999px 0 0;
 }
 
 .hero__frame img {
@@ -334,7 +332,7 @@ h1 em, h2 em { color: var(--gold); }
   max-width: none;
   margin-left: -100%;
   object-fit: cover;
-  object-position: center 40%;
+  object-position: center 12%;
 }
 
 .hero__photo figcaption {
@@ -832,12 +830,10 @@ h1 em, h2 em { color: var(--gold); }
   .hero__meta span { margin-left: 0; }
   .hero__photo {
     width: calc(100% - 1rem);
-    max-width: 26rem;
+    max-width: 23rem;
     height: auto;
-    aspect-ratio: 4 / 5.2;
     justify-self: center;
   }
-  .hero__frame img { object-position: center 42%; }
   .portraits, .details { --cols: 1; }
   .method__list { grid-template-columns: 1fr; }
   .portraits { width: 100%; max-width: 25rem; margin-inline: auto; }
