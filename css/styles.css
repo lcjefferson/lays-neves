@@ -86,7 +86,7 @@ h3 { font-size: clamp(1.75rem, 2.1vw, 2.2rem); font-weight: 400; }
 
 em { font-style: italic; font-weight: 300; }
 h1 em, h2 em { color: var(--gold); }
-.about h2 em, .treat h2 em, .method h2 em, .close h2 em, .videos h2 em { color: var(--gold-ink); }
+.about h2 em, .treat h2 em, .method h2 em, .close h2 em, .videos h2 em, .faq h2 em { color: var(--gold-ink); }
 
 .kicker {
   display: flex;
@@ -178,14 +178,15 @@ h1 em, h2 em { color: var(--gold); }
   padding: 0.5rem 4vw;
   border-bottom: 1px solid transparent;
   color: var(--paper);
-  transition: background 0.4s ease, border-color 0.4s ease;
+  /* fundo sempre escuro: logo e links são claros e somem sobre as seções brancas */
+  background: rgba(14, 13, 11, 0.92);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  transition: border-color 0.4s ease;
 }
 
 .nav.is-stuck,
 .nav.is-open {
-  background: rgba(14, 13, 11, 0.9);
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
   border-bottom-color: var(--line-light);
 }
 
@@ -327,12 +328,9 @@ h1 em, h2 em { color: var(--gold); }
 
 .hero__frame img {
   display: block;
+  width: 100%;
   height: 100%;
-  width: 200%;
-  max-width: none;
-  margin-left: -100%;
   object-fit: cover;
-  object-position: center 12%;
 }
 
 .hero__photo figcaption {
@@ -384,7 +382,7 @@ h1 em, h2 em { color: var(--gold); }
 
 @keyframes drift { to { transform: translateX(-50%); } }
 
-.about, .treat, .method, .close, .cases, .videos, .visit { padding: var(--space) 0; }
+.about, .treat, .method, .close, .cases, .videos, .faq, .visit { padding: var(--space) 0; }
 
 /* A dra. */
 
@@ -426,11 +424,10 @@ h1 em, h2 em { color: var(--gold); }
 .about__photo--main {
   grid-area: 1 / 1 / 2 / 10;
   aspect-ratio: 4 / 5;
-  border-radius: 999px 999px 0 0;
 }
 
-.about__photo--bs {
-  grid-area: 1 / 7 / 2 / 13;
+.about__photo--detail {
+  grid-area: 1 / 8 / 2 / 13;
   align-self: end;
   position: relative;
   aspect-ratio: 3 / 4;
@@ -760,6 +757,22 @@ h1 em, h2 em { color: var(--gold); }
   text-transform: uppercase;
   color: var(--gold);
 }
+
+/* Dúvidas e chamadas */
+
+.cases__cta { margin: 4.5rem 0 0; text-align: center; }
+.close__note { margin: 1.6rem 0 0; color: var(--muted); }
+.faq { background: var(--ivory); }
+.faq__shell { max-width: 52rem; }
+.faq__list { margin-top: 3rem; border-bottom: 1px solid var(--line); }
+.faq details { border-top: 1px solid var(--line); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.4rem 0; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--serif); font-size: 1.8rem; color: var(--gold-ink); }
+.faq details[open] summary::after { content: "–"; }
+.faq summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.faq h3 { font-size: 1.4rem; line-height: 1.25; }
+.faq details p { margin: 0 0 1.5rem; color: var(--ink-soft); }
 
 /* Entrada suave ao rolar (classes aplicadas pelo JS) */
 
